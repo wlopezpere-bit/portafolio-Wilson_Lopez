@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Mi Portafolio</div>
+        <nav>
+            <a href="#QuienSoy">Quién Soy</a>
+            <a href="#Herramientas">Herramientas</a>
+            <a href="#Proyectos">Proyectos</a>
+            <a href="#HojaDeVida">Hoja de Vida</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="QuienSoy" class="section hero">
+            <h1>Hola, Soy Wilson Lopez.</h1>
+            <p class="subtitle">Aquí hay más de lo que necesitas saber sobre mí.</p>
+            
+            <div class="content-box">
+                <p>
+                    Soy un desarrollador de software , habiendo transicionado desde la Ingeniería, lo que me proporciona una "perspectiva analítica y orientada a procesos" única. Mi pasión por la programación, junto con una "curiosidad incesante", me impulsa a buscar soluciones innovadoras y enfrentar desafíos complejos. Mi misión es crear valor a través de la tecnología, combinando mi visión técnica con mi habilidad para resolver problemas.
+                </p>
+            </div>
+            <div class="soft-skills">
+                <h2>Otras Habilidades Clave:</h2>
+                <ul>
+                    <li><i class="fas fa-brain"></i> Solución Analítica de Problemas</li>
+                    <li><i class="fas fa-seedling"></i> Aprendizaje Activo y Adaptabilidad</li>
+                    <li><i class="fas fa-lightbulb"></i> Creatividad e Innovación</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="herramientas" class="section">
+            <h2><i class="fas fa-tools"></i> Herramientas que uso</h2>
+            <div class="tools-grid">
+                <div class="tool-category">
+                    <h3>Lenguajes de Programación</h3>
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="tool-category">
+                    <h3>Backend </h3>
+                    <ul>
+                        <li>Node.js </li>
+                        <li>PostgreSQL / MongoDB</li>
+                        <li>APIs</li>
+                    </ul>
+                </div>
+                <div class="tool-category">
+                    <h3>DevOps & Control</h3>
+                    <ul>
+                        <li>Git / GitHub</li>
+                        <li>Vercel</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="section">
+            <h2><i class="fas fa-code"></i> Proyectos de Aula</h2>
+            <div class="projects-container">
+                
+                <article class="project-card">
+                    <h3>Autos Colombia</h3>
+                    <p>
+                        Aplicación web de compra y venta de vehículos en Colombia, que permite a los usuarios buscar, filtrar y listar autos disponibles para la venta.
+                    </p>
+                    <p class="tech-stack">Tecnologías: JavaScript, Next.js, MongoDB.</p>
+                    <a href="https://github.com/RicherClar02/autos_colombia.git" target="_blank" class="project-link"><i class="fab fa-github"></i> Ver Código</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Encriptacion</h3>
+                    <p>
+                       Aplicación web de busqueda de empresas en la ciudad de villavicencio donde aparece toda su imformacion y guarda la imagen de la empresa encriptada en la base de datos.
+                    </p>
+                    <p class="tech-stack">Tecnologías Usadas: JavaScript, MongoDB, CSS.</p>
+                    <a href="https://github.com/brayanmac383-web/encriptacion.git" target="_blank" class="project-link"><i class="fab fa-github"></i> Ver Código</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="cv" class="section download-section">
+    <h2><i class="fas fa-file-pdf"></i> Hoja De Vida</h2>
+    <p>Descarga mi Hoja de Vida detallada con mi formación académica y certificaciones.</p>
+    
+    <a href="https://drive.google.com/file/d/1fRCjtKtTrBdj0GJOQvtyD8LXzAaxfQeB/view?usp=sharing" target="_blank" class="download-button">
+        Descarga Hoja De Vida <i class="fas fa-download"></i>
+    </a>
+</section>
+    </main>
+
+    <footer>
+        <p>Desarrollado y desplegado con Vercel. &copy; 2025 Wilson Lopez</p>
+    </footer>
+
+</body>
+</html>
